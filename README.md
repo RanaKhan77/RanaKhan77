@@ -4,11 +4,11 @@
 
 # 👋 Rana Khan
 
-### 🛡️ Security Researcher · Bug Bounty Hunter · Founder of [2m2mny.com](https://2mny.com)
+### 🛡️ Security Researcher · Bug Bounty Hunter · Founder of [2mny.com](https://2mny.com)
 
 **I find weaknesses before attackers do.** I'm a security researcher from **Bangladesh 🇧🇩** hunting
 web vulnerabilities — and building the tools that make hunting repeatable: the **333-module bug bounty
-platform & commercial scanner** at [2m2mny.com](https://2mny.com), open-source scanners, and OSINT that
+platform & commercial scanner** at [2mny.com](https://2mny.com), open-source scanners, and OSINT that
 shows what attackers already know. Everything I build is defensive: detect it, prove it, fix it first.
 
 [![Website](https://img.shields.io/badge/🌐_2MNY_Security-2mny.com-00C853?style=for-the-badge)](https://2mny.com)
@@ -188,7 +188,7 @@ without hosting it themselves. Run the free instant check at [**2mny.com**](http
 ## 📡 Now
 
 🔨 **Shipping** the next [Community Edition](https://github.com/RanaKhan77/Website-Vulnerability-Scanner) batch — 218 modules and climbing <br>
-🛰️ **Growing [2m2mny.com](https://2mny.com)** — the 333-module bug bounty platform & commercial scanner <br>
+🛰️ **Growing [2mny.com](https://2mny.com)** — the 333-module bug bounty platform & commercial scanner <br>
 📚 **Curating** [awesome-cyber-security-heaven](https://github.com/RanaKhan77/awesome-cyber-security-heaven) (1485 tools) & [Awesome-Bangladesh](https://github.com/RanaKhan77/Awesome-Bangladesh) <br>
 💬 Questions or ideas? → [Community Discussions](https://github.com/RanaKhan77/Website-Vulnerability-Scanner/discussions)
 
