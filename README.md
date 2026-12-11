@@ -102,9 +102,9 @@ git clone https://github.com/RanaKhan77/Exposure-Check-OSINT.git   # know what a
 ```
 
 ### 🌐 [2MNY Security](https://2mny.com) — the managed protection platform
-<a href="https://2mny.com"><img src="assets/2mny-platform.svg" width="100%" alt="2MNY Security — managed protection platform · 333-module engine · 2mny.com" /></a>
+<a href="https://2mny.com"><img src="assets/2mny-platform.svg" width="100%" alt="2MNY Security — managed protection platform · 328-module engine · 2mny.com" /></a>
 
-The full **333-module engine** with continuous attack monitoring, attack-surface diffing and
+The full **328-module engine** with continuous attack monitoring, attack-surface diffing and
 redacted customer reporting — plus a bug bounty platform — protecting teams that want the coverage
 without hosting it themselves. Run the free instant check at [**2mny.com**](https://2mny.com) — no signup needed.
 
@@ -159,7 +159,7 @@ without hosting it themselves. Run the free instant check at [**2mny.com**](http
 
 <div align="center">
 
-![Protection Modules Built](https://img.shields.io/badge/Protection_Modules_Built-333-00C853?style=for-the-badge)
+![Protection Modules Built](https://img.shields.io/badge/Protection_Modules_Built-328-00C853?style=for-the-badge)
 ![Open-Source Modules](https://img.shields.io/badge/Open--Source_Modules-218-2196F3?style=for-the-badge)
 ![Tools_Curated](https://img.shields.io/badge/Tools_Curated-1502-FF6F00?style=for-the-badge)
 ![Free Forever](https://img.shields.io/badge/Free_Tier-Always_Available-00C853?style=for-the-badge)
